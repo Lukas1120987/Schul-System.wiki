@@ -49,13 +49,9 @@ Eine zentrale Benutzerverwaltung schützt vor unberechtigtem Zugriff.
 |-----------------------|---------------------|
 | Grundfunktionen       | ✅ Funktionsfähig    |
 | Weiterentwicklung     | 🚧 In Arbeit         |
-| Erweiterungen (z. B. Ausleihe, ToDo) | 🛠 Geplant     |
+| Erweiterungen (2FA-Authentifizierung) | 🛠 Geplant     |
 
 ---
 
-## 📷 Beispielansicht
+## Infos zu den Modulen
 
-*(Hier kannst du eigene Bilder oder GIFs einfügen, z. B.:)*
-
-```markdown
-![Dashboard](images/dashboard.png)
