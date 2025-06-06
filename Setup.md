@@ -3,3 +3,5 @@ Bei dem ersten Start wird folgender Ladebildschirm angezeigt:
 
 Danach werden Sie aufgefordert einen Admin-Account zu erstellen. Merken Sie sich bitte ihre Zugangsdaten!
 ![Setup-Bildschirm der Accounterstellung](https://cdn.discordapp.com/attachments/1380542231135653980/1380574352357068820/IMG_1500.jpeg?ex=68445f8f&is=68430e0f&hm=b0a9243e7ac5d9ab09b8006088bf2269bd63ec6242c4b6aa16a6893ca703b06e&)
+
+Wenn Sie sich danach im Login anmelden, gelangen Sie zum Dashboard.
