@@ -1,2 +1,2 @@
 Bei dem ersten Start wird folgender Ladebildschirm angezeigt:
-![Ladebildschirm beim Setup](https://cdn.discordapp.com/attachments/1380542231135653980/1380542276371087440/Set_UP_Screen.jpg?ex=684441af&is=6842f02f&hm=4ca683862616f2e9ef03e4e6ee4a5b126b8aab4e79d96a6bd8b4bc51b166fc9c&)
+![Ladebildschirm beim Setup](https://cdn.discordapp.com/attachments/1380542231135653980/1380573828098424863/IMG_1506.jpeg?ex=68445f12&is=68430d92&hm=6eb3cb0ade1f1467038321ede9016cba5ce98f7209f65067865afa79d1278b46&)
