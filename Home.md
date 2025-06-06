@@ -1,6 +1,6 @@
-# 📚 Willkommen bei **EduClass – dem digitalen Schulverwaltungssystem**
+# 📚 Willkommen bei **SchulSystem – dem digitalen Schulverwaltungssystem**
 
-**EduClass** ist ein modulares Schulverwaltungssystem, das speziell für den Einsatz an Schulen entwickelt wurde.  
+**SchulSystem** ist ein modulares Schulverwaltungssystem, das speziell für den Einsatz an Schulen entwickelt wurde.  
 Es vereint zentrale Funktionen wie **Stundenplanung**, **Kommunikation**, **Dateiablage** und **digitale Lernmodule** in einer benutzerfreundlichen Oberfläche.
 
 Ziel ist es, den Schulalltag effizienter, transparenter und digitaler zu gestalten – für Lehrkräfte, Schüler*innen und Verwaltungspersonal.
@@ -37,8 +37,8 @@ Beim ersten Start werden automatisch:
 
 ## 🔒 Datenschutz & Sicherheit
 
-EduClass speichert alle Daten **lokal in JSON-Dateien** und kann vollständig **offline betrieben** werden.  
-Eine zentrale Benutzerverwaltung schützt vor unberechtigtem Zugriff.  
+Das SchulSystem speichert alle Daten **lokal in JSON-Dateien** und kann vollständig **offline betrieben** werden.  
+Eine zentrale Benutzerverwaltung schützt vor unberechtigtem Zugriff. Um Updates und Sicherheitsupdates durchführen zu können, muss das Gerät mit dem Internet verbunden sein.
 *(Optionale Funktionen wie Passwortverschlüsselung und Export sind in Planung.)*
 
 ---
