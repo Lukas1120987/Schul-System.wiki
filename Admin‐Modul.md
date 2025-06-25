@@ -10,4 +10,4 @@ In dem Admin-Modul können alle notwendigen Dinge verwaltet werden.
 ***
 
 
-![Admin-Dashboard](https://cdn.discordapp.com/attachments/1380542231135653980/1380542274802290779/Benutzer_erstellen.jpg?ex=684441af&is=6842f02f&hm=5fba11543842eddd83d0e3a0c6a20791969ccfd4f3a14f17bd197fdb007a0215&)
+![Admin-Dashboard](https://cdn.discordapp.com/attachments/1380542231135653980/1380542274802290779/Benutzer_erstellen.jpg?ex=685ca56f&is=685b53ef&hm=ed1e22e673a53c86e367f9a84936514609b9e83cbe6f52af2115b31851c3ea61&)
